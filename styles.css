@@ -88,3 +88,16 @@ h2{font-family:var(--serif);font-size:1.8rem;font-weight:600;line-height:1.25;le
 .paper-original figcaption{display:flex;flex-direction:column;gap:5px;padding:11px 2px 0;color:var(--muted);font-size:.875rem;line-height:1.55}
 .figure-hint{color:var(--blue)}
 @media(max-width:760px){.paper-original{width:100%;max-width:560px;margin-inline:auto}}
+
+/* Critical review: expose each contribution and keep evaluation scope readable. */
+.paper-content>p.paper-thesis{font-size:1.0625rem;font-weight:650;color:var(--ink);line-height:1.65;margin-top:8px}
+.contract-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px;padding:13px 0 0;margin:0;color:var(--muted);font-size:.875rem;line-height:1.7}
+.contract-list li{border-left:2px solid var(--line);padding-left:10px;min-width:0}
+.paper-original figcaption{font-size:.8125rem;line-height:1.7}
+.paper-content{min-width:0}
+@media(max-width:1000px){.contract-list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.paper-content>p.paper-thesis{font-size:1.0625rem}.contract-list{font-size:.9375rem}.paper-original{max-width:560px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Keep language and theme controls legible on narrow English navigation. */
+.language,.theme-toggle{flex-shrink:0;white-space:nowrap}
+@media(max-width:390px){.header-inner nav{gap:8px;margin-right:0}.header-inner{gap:4px}.wordmark{font-size:1.05rem}}
